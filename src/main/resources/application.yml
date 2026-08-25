@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: langfuse-prompt-demo
+  cache:
+    caffeine:
+      spec: expireAfterWrite=60s,maximumSize=100
+
+langfuse:
+  host: http://localhost:3000
+  public-key: pk-1234
+  secret-key: sk-5678
